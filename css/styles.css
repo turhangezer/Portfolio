@@ -311,11 +311,8 @@
 }
 .project { border-bottom: 1px solid var(--color-rule); }
 .project-media {
-    display: grid;
-    place-items: center;
     aspect-ratio: 3 / 2;
-    background: var(--color-portrait);
-    color: var(--color-ink);
+    background: var(--color-paper-2);
     border: 1px solid var(--color-rule-2);
     border-radius: var(--radius-card);
     overflow: clip;
@@ -323,17 +320,7 @@
 .project-media img {
     width: 100%;
     height: 100%;
-    min-height: 0;
     object-fit: cover;
-    object-position: center 47%;
-    filter: grayscale(1);
-}
-.project-analysis img { object-position: center 32%; }
-.project-university img {
-    width: 42%;
-    height: 100%;
-    object-fit: contain;
-    filter: grayscale(1) contrast(.76) brightness(1.4);
 }
 .project-copy { padding-block: var(--space-lg); }
 .project-copy p, .qualification p:not(.career-date) { margin-top: var(--space-sm); }
