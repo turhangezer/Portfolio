@@ -1,0 +1,8 @@
+{
+  "route": "/Portfolio/",
+  "source": "index.html",
+  "baseline": "c2acb25",
+  "preserved": ["section anchors and project destinations", "portrait and three project images", "education and certificates", "resume download and contact links"],
+  "introduced": ["Turkish experience entries from the supplied image", "Console graphite palette", "accessible mobile navigation and a static heading"],
+  "sources": ["index.html:29", "index.html:66", "index.html:390", "index.html:661", "index.html:740"]
+}
