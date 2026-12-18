@@ -15,3 +15,16 @@ if (backToTop) {
     backToTop.addEventListener("blur", updateBackToTop);
     updateBackToTop();
 }
+
+const languageLink = document.querySelector(".language-switch a");
+
+if (languageLink) {
+    const destination = new URL(languageLink.href);
+    const updateLanguageLink = () => {
+        destination.hash = window.location.hash;
+        languageLink.href = destination.href;
+    };
+
+    window.addEventListener("hashchange", updateLanguageLink);
+    updateLanguageLink();
+}
