@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Turhan Gezer, SAP ABAP geliştiricisi ve bilgisayar mühendisi. SAP S/4HANA deneyimi, projeleri ve iletişim bilgileri.">
-    <meta name="theme-color" content="#101216">
+    <meta name="theme-color" content="#f7f9fc">
     <title>Turhan Gezer | SAP ABAP Geliştiricisi</title>
     <link rel="canonical" href="https://turhangezer.github.io/Portfolio/">
     <link rel="alternate" hreflang="tr" href="https://turhangezer.github.io/Portfolio/">
@@ -14,7 +14,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400&family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
+    <script src="js/theme.js"></script>
+    <link href="css/styles.css?v=dual-theme" rel="stylesheet">
     <script src="js/scripts.js" defer></script>
 </head>
 <body>
@@ -28,9 +29,17 @@
                 <a href="#projects">Projeler</a>
                 <a class="nav-contact" href="#contact">İletişim</a>
             </div>
-            <div class="language-switch" role="group" aria-label="Site dili">
-                <span lang="tr" aria-current="page"><span aria-hidden="true">TR</span><span class="visually-hidden">Türkçe</span></span>
-                <a href="en/" lang="en" hreflang="en" aria-label="English">EN</a>
+            <div class="nav-settings">
+                <button class="theme-toggle" type="button" aria-label="Koyu tema" aria-pressed="false" hidden>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M20.5 14.6A8.9 8.9 0 0 1 9.4 3.5 9 9 0 1 0 20.5 14.6Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    Koyu
+                </button>
+                <div class="language-switch" role="group" aria-label="Site dili">
+                    <span lang="tr" aria-current="page"><span aria-hidden="true">TR</span><span class="visually-hidden">Türkçe</span></span>
+                    <a href="en/" lang="en" hreflang="en" aria-label="English">EN</a>
+                </div>
             </div>
         </nav>
     </header>
